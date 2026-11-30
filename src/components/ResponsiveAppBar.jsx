@@ -78,7 +78,7 @@ function ResponsiveAppBar() {
                         />
                     </Box>
                     <Box sx={{ flexGrow: 1, display: { xs: 'flex', md: 'none' }, justifyContent: 'center' }}>
-                        <RouterLink to="/"><img src={logo} alt="Company Logo" style={{ height: '35px' }} /></RouterLink>
+                        <RouterLink to="/"><img src={logo} alt="Debaters’ Council of Sri Lanka" style={{ height: '35px' }} /></RouterLink>
                     </Box>
                     <Box sx={{ flexGrow: 1, display: { xs: 'none', md: 'flex' }, justifyContent: 'center' }}>
                         {NAVIGATION_ITEMS.map((page) => {
