@@ -1,0 +1,3 @@
+# The console lives on the tracker site. Cloudflare reads this file at deploy.
+/admin https://debate-tracker-v2-ui.vercel.app/admin 302
+/admin/* https://debate-tracker-v2-ui.vercel.app/admin/:splat 302
